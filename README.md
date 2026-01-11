@@ -26,24 +26,40 @@ Package: com.saucelabs.mydemoapp.android
 
 ## 📂 Project Structure
 
-Android-Automation
-│
-├── src
-│ └── test
-│ ├── java
-│ │ ├── pages → Page Object classes
-│ │ ├── stepdefinitions → Cucumber step definitions
-│ │ └── runners → Cucumber test runner
-│ │
-│ └── resources
-│ └── features
-│ ├── catalog.feature
-│ └── checkout.feature
-│
+```
+android-automation/
 ├── pom.xml
-└── README.md
+├── README.md
+└── src
+    └── test
+        ├── java
+        │   ├── pages
+        │   │   ├── BasePage.java
+        │   │   ├── CatalogPage.java
+        │   │   ├── ProductDetailPage.java
+        │   │   ├── CartPage.java
+        │   │   └── CheckoutPage.java
+        │   │
+        │   ├── stepdefinitions
+        │   │   ├── CommonSteps.java
+        │   │   ├── CatalogSteps.java
+        │   │   ├── ProductDetailSteps.java
+        │   │   ├── CartSteps.java
+        │   │   ├── CheckoutSteps.java
+        │   │   └── Hooks.java
+        │   │
+        │   ├── runners
+        │   │   └── TestRunner.java
+        │   │
+        │   └── utils
+        │       └── DriverManager.java
+        │
+        └── resources
+            └── features
+                ├── catalog.feature
+                └── checkout.feature
 
-
+```
 ---
 
 ## 🧪 Test Scenarios
